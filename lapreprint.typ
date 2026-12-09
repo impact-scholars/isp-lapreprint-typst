@@ -386,8 +386,7 @@
       }
       if summary != none {
         if abstract != none { parbreak() }
-        text(fill: theme, weight: "semibold", size: 9pt, "Plain Language Summary")
-        parbreak()
+        block(sticky: true, text(fill: theme, weight: "semibold", size: 9pt, "Plain Language Summary"))
         // center images in the summary (MyST drops the image's `:align:`)
         {
           show image: it => align(center, it)
